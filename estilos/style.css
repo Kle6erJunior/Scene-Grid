@@ -65,14 +65,6 @@ p.subtitulo{
 
 div.filmes{
     display: grid;
-    grid-template-columns: repeat(6, 160px);
-    gap: 40px;
-    justify-content: center;
-    margin-top: 50px;
-}
-
-div.filmes{
-    display: grid;
     grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); /*minmax(160px, 1fr) define o tamanho de cada coluna como “no mínimo 160px, no máximo 1fr”. O fr é uma fração do espaço livre: 1fr significa “uma parte do que sobrar”.
     repeat(auto-fill, ...) manda o navegador criar quantas colunas couberem.*/
     gap: 40px 24px; /*o primeiro é o espaço entre linhas (vertical) e o segundo é o espaço entre colunas (horizontal).*/
