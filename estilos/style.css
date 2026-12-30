@@ -27,6 +27,9 @@ header{
     max-height: 170px;
     background-color: var(--cor-header);
     padding: 10px 0 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1;
 }
 
 header > nav > a{
