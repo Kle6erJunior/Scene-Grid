@@ -17,7 +17,7 @@
 
 html{
     background-color: #14181C;
-    scroll-behavior: smooth; /* rolagem suave */}
+    scroll-behavior: smooth;}
 
 body{
     background-image: linear-gradient(to bottom, var(--cor-principal));
